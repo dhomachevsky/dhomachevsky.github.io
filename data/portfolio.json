@@ -232,9 +232,9 @@
     },
     {
         "id": 30,
-        "title": "Save the Humans",
+        "title": "A Quiet Night at Camp",
         "type": "pixel-art",
-        "description": "A retro pixel art game screen featuring a lone planet drifting through space, colorful stars, and a row of futuristic alien characters beneath a bold mission title.",
+        "description": "A retro pixel art game scene depicting a lonely campsite at sunset, surrounded by towering pine trees. A small campfire illuminates a solitary traveler standing between a makeshift tent and rustic wooden facilities, while a warm twilight sky stretches across the horizon. The scene evokes a nostalgic survival adventure atmosphere.",
         "image": "images/portfolio/pixel-art/jans-camp.webp",
         "featured": false
     },
